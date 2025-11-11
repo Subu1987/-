@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="card p-4 shadow-sm">
+  <h4>Upload a .msg File</h4>
+  <form action="/upload" method="post" enctype="multipart/form-data" class="mt-3">
+    <input type="file" name="msgfile" accept=".msg" class="form-control" required>
+    <button type="submit" class="btn btn-primary mt-3">Upload</button>
+  </form>
+</div>
+{% endblock %}
